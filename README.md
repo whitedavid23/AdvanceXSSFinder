@@ -77,6 +77,7 @@ We provide **practical, industry-ready skills** across **Offensive Security, Def
 ---
 
 ## 📥 Installation
+##setup Video: https://youtu.be/72IkoRD6hkk
 
 ### 🔹 Linux (Ubuntu/Debian)
 ```bash
@@ -142,7 +143,7 @@ Select ChromeDriver path (chromedriver.exe on Windows or /usr/local/bin/chromedr
 Click Start Scan
 
 
-🎥 ##setup Video:## https://youtu.be/72IkoRD6hkk
+
 
 👉 Watch Setup & Usage Video
 
@@ -200,3 +201,4 @@ Click Start Scan
 ## ⚠️ Disclaimer
 
 All content and resources provided are for **educational purposes only**. Unauthorized use or exploitation of tools, techniques, or knowledge may have legal consequences.
+
